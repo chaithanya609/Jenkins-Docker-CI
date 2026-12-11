@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Program Files\Common Files\Oracle\Java\javapath\java.exe hello.java'
+                bat 'C:\Program Files\Common Files\Oracle\Java\javapath\java.exe main.java'
             }
         }
 
