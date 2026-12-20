@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\Program Files\Common Files\Oracle\Java\javapath\java.exe main.java'
+                bat '"C:\\Program Files\\Common Files\\Oracle\\Java\\javapath\\java.exe" main.java'
             }
         }
 
@@ -28,7 +28,6 @@ pipeline {
         stage('4. Push Image to Registry') {
             steps {
                 bat "docker push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
-               
             }
         }
     }
